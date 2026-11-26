@@ -1,0 +1,30 @@
+{
+  "output_language": "English",
+  "author_emails": ["you@example.com"],
+  "repos": ["~/dev/your-project", "~/dev/another-project"],
+  "ignored_repos": [],
+  "infra_paths": ["~/work-logs"],
+  "work_logs_dir": "~/work-logs",
+  "worktrees_dir": "~/dev/.worktrees",
+  "state_dir": "~/.local/state/agentic-toolkit",
+  "protected_branches": ["main", "master"],
+  "staging_branch": "staging",
+  "daily_close_time": "17:45",
+  "orca_cli": "",
+  "models": {
+    "frontier": "<frontier-model-id>",
+    "main": "<main-model-id>",
+    "light": "<light-model-id>"
+  },
+  "price_table_url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+  "pricing_overrides": {
+    "<model-id-substring-missing-from-the-table>": {"input": 0.0, "cache_write": 0.0, "cache_read": 0.0, "output": 0.0}
+  },
+  "blocked_command_patterns": [
+    "gh\\s+workflow\\s+run\\s+\\S*prod",
+    "supabase\\s+db\\s+push\\b.*--linked",
+    "vercel\\b.*--prod\\b",
+    "terraform\\s+apply\\b",
+    "kubectl\\b.*--context[= ]\\S*prod"
+  ]
+}

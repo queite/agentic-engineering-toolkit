@@ -1,0 +1,15 @@
+{
+  "name": "agentic-engineering-toolkit-marketplace",
+  "description": "Local marketplace that exposes the agentic engineering toolkit as a Claude Code plugin",
+  "owner": {
+    "name": "Queite"
+  },
+  "plugins": [
+    {
+      "name": "agentic-engineering-toolkit",
+      "version": "1.0.0",
+      "source": "./",
+      "description": "Skills, agents, guard hooks and evals for agent-driven software delivery"
+    }
+  ]
+}

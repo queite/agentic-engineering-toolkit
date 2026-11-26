@@ -1,0 +1,9 @@
+{
+  "name": "agentic-engineering-toolkit",
+  "version": "1.0.0",
+  "description": "Skills, agents, guard hooks and evals for running software delivery with autonomous coding agents under human gates.",
+  "license": "MIT",
+  "author": {
+    "name": "Queite"
+  }
+}
