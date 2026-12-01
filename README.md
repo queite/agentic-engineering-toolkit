@@ -168,7 +168,3 @@ docs/             design decisions
 - [skills/fleet-orchestrator/SKILL.md](skills/fleet-orchestrator/SKILL.md) - Fleet command
 - [skills/process-improver/SKILL.md](skills/process-improver/SKILL.md) - Continuous improvement and its autonomy boundary
 - [skills/tech-lead/models.md](skills/tech-lead/models.md) - Model tiers and effort per step
-
----
-
-**Documentation updated on: 27/11/2026**
